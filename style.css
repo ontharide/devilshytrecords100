@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url('background.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    color: white;
+}
+
+img.logo {
+    display: block;
+    margin: 10px auto;
+    width: 500px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    width: 30%;
+    min-width: 200px;
+    background: #111;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px white;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px red;
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+p.name {
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    display: inline-block;
+    text-shadow: 0px 0px 5px white;
+}
+
+.artist-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
